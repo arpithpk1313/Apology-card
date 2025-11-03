@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Baby Girl ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="app-container">
+        <div class="screen active" id="page-1">
+            <p class="subtitle">FOR MY</p>
+            <h1 class="title">Baby Girl <i class="fas fa-gem"></i></h1>
+            <p class="sorry-text">I am <span class="really">really</span></p>
+            <h2 class="apology">Happy</h2>
+            <p class="message-text">I made this specially just for you, for moments when you're mad. Take a deep breath, read slowly, and check what I made for you ❤️</p>
+            
+            <div class="tenor-gif-embed" data-postid="17629225" data-share-method="host" data-aspect-ratio="1" data-width="100%">
+                <a href="https://tenor.com/view/hello-kitty-cute-outfits-wink-gif-17629225">Hello Kitty Cute GIF</a>
+                from <a href="https://tenor.com/search/hello+kitty-gifs">Hello Kitty GIFs</a>
+            </div> 
+            <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+            <button class="nav-btn next-btn" data-next="page-2">Next &rarr;</button>
+        </div>
+
+        <div class="screen" id="page-2">
+            <p class="instruction">Match all the pairs to continue</p>
+            <div class="game-grid" id="tic-tac-toe-grid">
+                </div>
+            <div class="nav-controls">
+                <button class="nav-btn back-btn" data-prev="page-1">&larr; Back</button>
+                <button class="nav-btn next-btn" id="game-next-btn" disabled data-next="page-3">Next &rarr;</button>
+            </div>
+        </div>
+
+        <div class="screen" id="page-3">
+            <div class="card-box letter-card">
+                <p class="subtitle letter-subtitle">A LETTER</p>
+                <h2 class="apology">FOR YOU <i class="fas fa-heart"></i></h2>
+                <h3 class="recipient">My Dearest Baby Girl ,</h3>
+                <p class="letter-body">I'm sorry for the moments I hurt you. You mean everything to me — and I just want your smile back. ❤️</p>
+                <p class="signature">With all my love — **Kaju Katli** <i class="fas fa-heart"></i></p>
+                <img src="kitten_on_card.png" alt="Kitten on Card" class="card-character-img">
+            </div> 
+            
+            <h3 class="section-title-merged">I made you two special cards:</h3>
+            
+            <div class="card-slide merged-card">
+                <div class="card-details">
+                    <p>FROM: Me</p>
+                    <p>TO: My Love</p>
+                </div>
+                <div class="tenor-gif-embed" data-postid="6570595561982414858" data-share-method="host" data-aspect-ratio="0.950413" data-width="100%">
+                    <a href="https://tenor.com/view/good-morning-beautiful-hope-you-have-a-wonderful-day-cute-mocha-gif-6570595561982414858">Good Morning Beautiful Sticker</a>
+                    from <a href="https://tenor.com/search/good+morning-stickers">Good Morning Stickers</a>
+                </div> 
+                <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+                <p class="card-message">I love flowers For You ❤️</p>
+                <div class="card-footer">
+                    <p>DATE: Now</p>
+                    <p>VALID FOR: Forever</p>
+                    <p class="signature-small">Your Kaju Katli ❤️</p>
+                </div>
+            </div>
+            
+            <div class="card-slide merged-card">
+                <div class="card-details">
+                    <p>FROM: Me</p>
+                    <p>TO: My Love</p>
+                </div>
+                <div class="tenor-gif-embed" data-postid="22393619" data-share-method="host" data-aspect-ratio="1.20755" data-width="100%">
+                    <a href="https://tenor.com/view/mimibubu-gif-22393619">Mimibubu Sticker</a>
+                    from <a href="https://tenor.com/search/mimibubu-stickers">Mimibubu Stickers</a>
+                </div> 
+                <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+                <p class="card-message">You are my whole world! 🌍</p>
+                <div class="card-footer">
+                    <p>DATE: Always</p>
+                    <p>VALID FOR: Eternity</p>
+                    <p class="signature-small">Your kaju Katli ❤️</p>
+                </div>
+            </div>
+            <div class="nav-controls">
+                <button class="nav-btn back-btn" data-prev="page-2">&larr; Back</button>
+                <button class="nav-btn next-btn" data-next="page-5">Next &rarr;</button>
+            </div>
+        </div>
+
+        <div class="screen" id="page-5">
+            <h2 class="section-title">Songs Dedicated To You <i class="fas fa-heart"></i></h2>
+            <div class="music-player">
+                <img src="album-art.png" id="album-art" alt="Album Art" class="album-art-img">
+                <p class="status-text" id="music-status">PAUSED</p>
+                <p class="song-title" id="song-title">Loading Song...</p>
+                <audio id="audio-player"></audio>
+
+                <div class="timeline">
+                    <span id="current-time">0:00</span>
+                    <input type="range" id="seek-bar" value="0">
+                    <span id="duration">0:00</span>
+                </div>
+                <div class="controls">
+                    <button id="prev-song-btn"><i class="fas fa-backward"></i></button>
+                    <button id="play-pause-btn"><i class="fas fa-play"></i></button>
+                    <button id="next-song-btn"><i class="fas fa-forward"></i></button>
+                </div>
+            </div>
+            <div class="nav-controls">
+                <button class="nav-btn back-btn" data-prev="page-3">&larr; Back</button>
+                <button class="nav-btn next-btn" data-next="page-6">Next &rarr;</button>
+            </div>
+        </div>
+
+        <div class="screen" id="page-6">
+            <div class="card-box final-card">
+                <p class="subtitle">FOR MY LOVE <i class="fas fa-heart"></i></p>
+                <h2 class="thank-you-title">Thank You</h2>
+                <h3 class="final-message">FOR BEING MINE <i class="fas fa-heart"></i></h3>
+                <p class="thank-you-body">I hope this little space made you smile. You are my favorite part of every day — always.</p>
+                <p class="signature">made with ❤️ and sparkles — forever yours ✨</p>
+                
+                <div class="tenor-gif-embed" data-postid="22393619" data-share-method="host" data-aspect-ratio="1.20755" data-width="100%">
+                    <a href="https://tenor.com/view/mimibubu-gif-22393619">Mimibubu Sticker</a>
+                    from <a href="https://tenor.com/search/mimibubu-stickers">Mimibubu Stickers</a>
+                </div> 
+                <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+                </div>
+            <div class="nav-controls">
+                <button class="nav-btn back-btn" data-prev="page-5">&larr; Back</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
